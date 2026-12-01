@@ -48,3 +48,9 @@ Format je Meldung:
 - Status neu: v6.6 live im Repo; v6.7 und v6.8 warten auf Zusammenführen
 - Frist: —
 - AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro
+- Was: v6.8 auf main (PR #8–#10 zusammengeführt: gleiche Regelgrundlage wie die AGFK-Werkzeuge, DTV und Schwerverkehr aus den Zählstellen der SVZ 2021). Offen als PR #11–#13: v6.9 Variantenvergleich verteilt Breiten nach Regelwerten, Zweirichtungsradweg einseitig 3,00 m; v6.10 Belastungsbereiche aus ERA 2010 Bild 7 abgelesen; v6.11 OSM-Auszug Saarland (Straßen ohne Internetabfrage, Umfeld mit Schulen, Kitas, Querungen).
+- Status neu: v6.8 live im Repo; v6.9 bis v6.11 warten auf Zusammenführen (Reihenfolge #11, #12, #13); Plugin-Ordner auf dem PC aufgeräumt
+- Frist: —
+- AKUT: nein
