@@ -66,3 +66,9 @@ Format je Meldung:
 - Status neu: PR #26 und #27 live; PR #28 wartet auf Zusammenführen; Test am Handy steht aus
 - Frist: —
 - AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro · AGFK-Werkzeuge, RadPlan Pro
+- Was: AGFK-Werkzeuge zeigen den Werktagswert (Di–Do) der Zählstellen neben dem DTV – Zuständigkeiten v84, Projekt-Check v51, VwV-StVO-Check v63; je ein Pull Request in agfk-werkzeuge und vwv-stvo offen. RadPlan Pro: PR #28 zusammengeführt (Mindestmaße Schutz- und Radfahrstreifen wie im Plugin). Plugin ANALYSE: Aufgabe „für QGIS 4 anpassen“ in Todoist angelegt.
+- Status neu: AGFK-Werkzeuge warten auf Zusammenführen und Browsertest; RadPlan Pro live auf neubau. Hinweis: Kundenfassungen unter Werkzeuge/kunden sind veraltet und werden nicht mehr gepflegt
+- Frist: 26.03.2027 – Plugin muss bis dahin auf QGIS 4 laufen (QGIS 3.44 scheidet aus der Langzeit-Schiene aus)
+- AKUT: nein
