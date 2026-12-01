@@ -36,3 +36,9 @@ Format je Meldung:
 - Status neu: v6.2 als Testfassung, Test in QGIS steht aus; Repo 2Rat/radinfrastruktur-zeichner wird danach archiviert
 - Frist: —
 - AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro
+- Was: Radverkehrsplaner Analyse v6.2 freigegeben (main): Zeichenwerkzeuge integriert, Pfeile und BUS-Schriftzug maßstäblich, neues Werkzeug „DXF exportieren“; in QGIS 3.40.13 getestet.
+- Status neu: Anspruch der Zeichenwerkzeuge festgelegt – Planungsskizze bis Vorplanung (LP 2), Markierungs- und Beschilderungsplan im Bestand, nicht zur Bauausführung; kein Ausbau Richtung CAD
+- Frist: —
+- AKUT: nein
