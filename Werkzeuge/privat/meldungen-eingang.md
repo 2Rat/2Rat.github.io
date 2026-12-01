@@ -30,3 +30,9 @@ Format je Meldung:
 - Status neu: Versionsverwaltung auf GitHub eingerichtet; Arbeitsweise Branch + Pull Request gegen main
 - Frist: —
 - AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro
+- Was: QGIS-Plugins zusammengelegt – „Radinfrastruktur Zeichner“ ist ab v6.2 Teil von „Radverkehrsplaner Analyse“ (Pull Request #2 im Repo 2Rat/radverkehrsplaner-analyse).
+- Status neu: v6.2 als Testfassung, Test in QGIS steht aus; Repo 2Rat/radinfrastruktur-zeichner wird danach archiviert
+- Frist: —
+- AKUT: nein
