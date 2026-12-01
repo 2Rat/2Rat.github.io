@@ -42,3 +42,9 @@ Format je Meldung:
 - Status neu: Anspruch der Zeichenwerkzeuge festgelegt – Planungsskizze bis Vorplanung (LP 2), Markierungs- und Beschilderungsplan im Bestand, nicht zur Bauausführung; kein Ausbau Richtung CAD
 - Frist: —
 - AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro
+- Was: v6.6 auf main (PR #4–#7 zusammengeführt: Analyse aufgeräumt, Regelwerte an einer Stelle, Entwurf aus Empfehlung, Mengen und Kosten aus der Zeichnung). v6.7 als PR #8 offen: gleiche Regelgrundlage wie die AGFK-Werkzeuge (FGSV-Mindestmaße 02/2024, ERA-Belastungsbereiche). v6.8 als PR #9 offen: DTV und Schwerverkehr aus den Zählstellen (SVZ 2021, Daten aus rp-geo.js) in den Analyse-Layer übernehmen.
+- Status neu: v6.6 live im Repo; v6.7 und v6.8 warten auf Zusammenführen
+- Frist: —
+- AKUT: nein
