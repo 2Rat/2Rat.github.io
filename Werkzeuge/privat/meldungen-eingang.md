@@ -24,3 +24,9 @@ Format je Meldung:
 ---
 
 ## Offen
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro
+- Was: QGIS-Plugin „Radverkehrsplaner Analyse“ v6.1 liegt jetzt im privaten Repo 2Rat/radverkehrsplaner-analyse (Branch main), vorher nur lokal am PC. Tests laufen automatisch bei jeder Änderung, Installations-ZIP entsteht je Versions-Tag.
+- Status neu: Versionsverwaltung auf GitHub eingerichtet; Arbeitsweise Branch + Pull Request gegen main
+- Frist: —
+- AKUT: nein
