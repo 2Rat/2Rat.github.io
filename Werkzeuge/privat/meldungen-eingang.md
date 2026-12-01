@@ -54,3 +54,15 @@ Format je Meldung:
 - Status neu: v6.10 live im Repo; v6.11 wartet auf Zusammenführen; Plugin-Ordner auf dem PC aufgeräumt
 - Frist: —
 - AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro
+- Was: Radverkehrsplaner Analyse v6.12 auf main (PR #13 und #14 zusammengeführt): OSM-Auszug Saarland als Quelle für „OSM-Daten laden“, Umfeld mit Schulen, Kitas und Querungen, Werktagswert der Zählstellen (Di–Do) als Feld mit Grenzfall-Hinweis; Korrektur der DTV-Übernahme (Seitenstraßen bekommen keinen Wert der Hauptstraße mehr). Datenpflege-Skript für die Unfalldaten wieder im Repo (PR #10).
+- Status neu: v6.12 live im Repo, keine offenen Pull Requests. Offen: Werktagswert in den AGFK-Werkzeugen anzeigen; Repo radinfrastruktur-zeichner archivieren
+- Frist: —
+- AKUT: nein
+
+### 2026-12-01 · Plugin Radverkehrsplaner ANALYSE Radplan Pro · RadPlan Pro
+- Was: RadPlan Pro an die Regelgrundlage von Plugin und AGFK-Werkzeugen angeglichen. Zusammengeführt (Branch neubau): PR #26 ERA-Belastungsbereiche mit den aus Bild 7 abgelesenen Grenzen, PR #27 Schutzstreifen-Hinweis ab 7,50 m Fahrbahn. Offen: PR #28 Mindestmaße Schutzstreifen 1,50 m und Radfahrstreifen 1,85 m (Regelmaß 2,25 m).
+- Status neu: PR #26 und #27 live; PR #28 wartet auf Zusammenführen; Test am Handy steht aus
+- Frist: —
+- AKUT: nein
