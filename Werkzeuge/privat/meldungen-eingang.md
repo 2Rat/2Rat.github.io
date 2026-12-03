@@ -78,3 +78,9 @@ Format je Meldung:
 - Status neu: PR #15 offen, wartet auf Freigabe; danach die drei Dateien ins Lotsen-Projekt hochladen
 - Frist: —
 - AKUT: nein
+
+### 2026-12-03 · Plugin Radverkehrsplaner ANALYSE Radplan Pro · Plugin ANALYSE
+- Was: v6.13 und v6.14 freigegeben (PR #15, #16, #17 zusammengeführt): Projektwissen für den Lotsen im Repo (docs/), Korrekturen an fünf Prüfungen, Preisquelle einheitlich „Kostenschätzung 2Rat“, neues Feld Ortslage, Schutzstreifen bei Tempo 30 als Einzelfall, eine Staffel für die Fahrradstraße. PR #18 (v6.15) offen: Radweg-Begründung prüft die Breite, Musterlösungen und Regelquerschnitte aus den zentralen Werten.
+- Status neu: PR #18 wartet auf Freigabe. Danach offen: Lauf in QGIS, Dokumente ins Lotsen-Projekt hochladen, Kostenansätze belegen
+- Frist: —
+- AKUT: nein
