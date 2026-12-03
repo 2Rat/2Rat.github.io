@@ -72,3 +72,9 @@ Format je Meldung:
 - Status neu: AGFK-Werkzeuge warten auf Zusammenführen und Browsertest; RadPlan Pro live auf neubau. Hinweis: Kundenfassungen unter Werkzeuge/kunden sind veraltet und werden nicht mehr gepflegt
 - Frist: 26.03.2027 – Plugin muss bis dahin auf QGIS 4 laufen (QGIS 3.44 scheidet aus der Langzeit-Schiene aus)
 - AKUT: nein
+
+### 2026-12-03 · Plugin Radverkehrsplaner ANALYSE Radplan Pro · Plugin ANALYSE
+- Was: Projektwissen für den RadPlan Lotsen (Feldlegende, Regelkatalog, Kostenkennwerte) mit Skript und Test als PR #15 angelegt, Stand v6.12. Plugin-Name einheitlich „Radverkehrsplaner Analyse“ (nicht „PRO“).
+- Status neu: PR #15 offen, wartet auf Freigabe; danach die drei Dateien ins Lotsen-Projekt hochladen
+- Frist: —
+- AKUT: nein
