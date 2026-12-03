@@ -84,3 +84,9 @@ Format je Meldung:
 - Status neu: PR #18 wartet auf Freigabe. Danach offen: Lauf in QGIS, Dokumente ins Lotsen-Projekt hochladen, Kostenansätze belegen
 - Frist: —
 - AKUT: nein
+
+### 2026-12-03 · Plugin Radverkehrsplaner ANALYSE Radplan Pro · Plugin ANALYSE
+- Was: v6.15 freigegeben (PR #18 zusammengeführt): Radweg-Begründung prüft die Breite, Musterlösungen und Regelquerschnitte aus den zentralen Werten. Offene Punkte des Regelkatalogs abgearbeitet.
+- Status neu: live auf main, Release v6.15. Offen: Dokumente ins Lotsen-Projekt hochladen, Lauf in QGIS, Kostenansätze belegen
+- Frist: —
+- AKUT: nein
